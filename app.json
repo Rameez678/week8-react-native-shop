@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "week8-fixed",
+    "slug": "week8-fixed",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7f1b0237-a8a0-4e95-955c-b713422df337"
+      }
+    },
+    "owner": "rameez584284288",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7f1b0237-a8a0-4e95-955c-b713422df337"
+    }
+  }
+}
